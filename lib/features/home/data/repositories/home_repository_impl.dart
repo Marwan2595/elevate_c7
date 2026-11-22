@@ -19,6 +19,11 @@ class HomeRepoImpl implements HomeRepo {
     return Future.value([CategoryEntity()]);
   }
 
+  //Success (5 productDTO ---> 5 productEntity)
+  //Success (0 productDTO ---> 0 productEntity)
+  //Error   (errMsg ---> errMsg)
+  //What Mocks do we need?
+
   @override
   Future<BaseResponse<List<ProductEntity>>> getProducts({
     String? categoryId,
